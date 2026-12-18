@@ -7,5 +7,5 @@
 - The layout assumes the supplied small layered graphs. The mobile tree shows one shortest path. Cycles and arbitrary shared dependencies need additional visualization before general imports.
 - Saved history has no pruning or schema conversion beyond migration 001. Desktop and Docker histories are separate.
 - Two Vite warnings mention Lucide's use client directives. The SPA is client-only. Chrome rendered the icons without runtime errors during verification.
-- Chrome, Edge, Playwright Firefox, WebKit and Docker were exercised locally. Hosted Actions, human screen-reader testing, physical mobile devices, production hosting, large graphs and arbitrary execution isolation remain unverified.
+- Chrome, Edge, Playwright Firefox, WebKit and Docker were exercised locally. Human screen-reader testing, physical mobile devices, production hosting, large graphs and arbitrary execution isolation remain unverified.
 - Trial history assumes a trusted local directory. Abrupt host termination can leave a stale running snapshot. There is no automatic pruning or resume. The picker scans history and displays the newest 50 entries. Search is limited to three reviewed upgrade pairs on two Linux runtimes.

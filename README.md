@@ -1,5 +1,7 @@
 # DecayLab
 
+[![Checks](https://github.com/Feronic77/decaylab/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/Feronic77/decaylab/actions/workflows/checks.yml)
+
 **Investigate Python upgrades from dependency graph to failing test.** DecayLab is a local web app for tracing dependencies, checking Python version constraints and comparing proposed repairs against controlled test runs.
 
 [Case study (PDF)](output/pdf/DecayLab-case-study.pdf) · [Quick start](#start-locally) · [Demo and screenshots](docs/DEMO.md) · [Architecture](docs/ARCHITECTURE.md) · [API](docs/API_SPECIFICATION.md) · [Release notes](docs/RELEASE_NOTES.md)
@@ -20,7 +22,14 @@ The [test contract](lab/fixtures/contract.py), [synthetic packages](lab/build_wh
 
 ## Start locally
 
-Download and extract the source or clone the repository. Install Python 3.12, uv, Node.js 24 and pnpm 11.25. Run these commands from the folder containing `pyproject.toml` in PowerShell. On macOS or Linux, substitute `pnpm` for `pnpm.cmd`.
+Download the [source ZIP](https://github.com/Feronic77/decaylab/archive/refs/heads/main.zip) and extract it, or clone the repository.
+
+```sh
+git clone https://github.com/Feronic77/decaylab.git
+cd decaylab
+```
+
+Install Python 3.12, uv, Node.js 24 and pnpm 11.25. Run these commands from the folder containing `pyproject.toml` in PowerShell. On macOS or Linux, substitute `pnpm` for `pnpm.cmd`.
 
 ```powershell
 uv sync --locked
@@ -115,7 +124,7 @@ pnpm.cmd --dir frontend build
 uv run python scripts/browser_check.py
 ```
 
-The browser workflow requires Chrome. See [testing instructions](docs/TESTING.md) and [setup troubleshooting](docs/SETUP.md). [Local QA](docs/RELEASE_QA.md) covered 140 Python tests and 26 automated accessibility checks in each of four browser channels. The [GitHub Actions workflow](.github/workflows/checks.yml) is configured. Hosted execution remains unverified.
+The browser workflow requires Chrome. See [testing instructions](docs/TESTING.md) and [setup troubleshooting](docs/SETUP.md). [Local QA](docs/RELEASE_QA.md) covered 140 Python tests and 26 automated accessibility checks in each of four browser channels. The [GitHub Actions workflow](.github/workflows/checks.yml) runs on pushes and pull requests. See [hosted results](https://github.com/Feronic77/decaylab/actions/workflows/checks.yml).
 
 ## Scope and next steps
 

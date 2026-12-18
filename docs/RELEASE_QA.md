@@ -1,6 +1,10 @@
 # Release QA · 14 December 2026
 
-The local desktop build passed the automated release checks. The tested source ends at commit `704f122`. Hosted CI, a human screen-reader walkthrough, physical mobile devices and public deployment remain unverified.
+The local desktop build passed the automated release checks. The tested source ends at commit `704f122`. A human screen-reader walkthrough, physical mobile devices and public deployment remain unverified.
+
+## Hosted verification on 18 December 2026
+
+The [first hosted check](https://github.com/Feronic77/decaylab/actions/runs/50340570074) passed on Ubuntu at public commit `956db9d`. It exercised the locked builds, Python suite, Chrome workflow and Compose configuration. Earlier commit references in these notes refer to development history retained outside the public snapshot.
 
 ## Clean installation
 

@@ -4,7 +4,7 @@
 - [x] Create local API, migrations, locks, sample snapshots and explorer.
 - [x] Verify preview, analysis, directed paths, details, JSON and persistent history.
 - [x] Repeat tests in clean local checkout, verify Compose and capture screenshot.
-- [x] Add CI definition. Hosted run awaits publication approval.
+- [x] Add CI definition. The first hosted run passed.
 - [x] Phase 4 · local manifest import, limits, safe errors, unknown transitive state, JSON export and adversarial input tests.
 - [x] Add opt-in public GitHub retrieval, commit-pinned root manifests, a bounded cache and provenance in JSON.
 - [x] Add opt-in PyPI metadata checks for samples and GitHub imports, including source-linked evidence and independent project bounds. Keep local files offline.
@@ -20,4 +20,5 @@
 - [x] Phase 10 · prepare the case study, diagrams, screenshots, demo script, local deployment guide, release notes and interview materials. Rehearse with Compose and a standalone archive.
 - [x] Generate and verify a private narrated demo with captions from the reviewed trials and backtest.
 - [x] Prepare the repository profile, README, API walkthrough, future roadmap and contribution guide. Review tracked files and local history before sharing.
-- [ ] Publication remains separate and requires explicit approval. Confirm licensing and visibility before any public release.
+- [x] Publish the approved source snapshot on GitHub and verify the hosted workflow.
+- [ ] Select a project license before packaging a tagged release.

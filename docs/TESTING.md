@@ -45,7 +45,7 @@ The Python suite covers static manifests, marker activation, version conflicts, 
 
 The Playwright script requires installed Chrome. It runs the built UI against a temporary local server with a fresh database. It checks navigation, phone tree selection, pan, zoom buttons, search, package selection, manifest display, export contents, two saves, reopening after reload, empty history, console errors and recovery from an injected HTTP 409. Screenshots go to .local. Review them after changes. Width checks cover 320, 390, 768, 1100 and 1440 pixels. These checks exercise DecayLab itself. The sample projects have no executable test suites.
 
-For Docker smoke testing, start Compose, save a sample, restart the service and verify its ID via /api/analyses. Check `docker compose exec explorer id` for UID 10001. GitHub Actions is configured for future use. No hosted run yet.
+For Docker smoke testing, start Compose, save a sample, restart the service and verify its ID via /api/analyses. Check `docker compose exec explorer id` for UID 10001. The [first hosted check](https://github.com/Feronic77/decaylab/actions/runs/50340570074) validated Compose configuration. Run the persistence check locally.
 
 For controlled trials follow [TRIALS.md](TRIALS.md). Run both matrices, compare Core 3.0, then search with budgets 2 and 3. Cancel a separate search after baseline and check completed rows survive. Check for leftovers with `docker ps -a --filter name=decaylab-trial`. The automated browser check uses temporary trial history. Run `uv run python -m scripts.benchmark_search` separately from the Docker trials.
 

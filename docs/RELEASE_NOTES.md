@@ -20,7 +20,7 @@ Use [local setup](../README.md#start-locally). The recorded demo is bundled. A c
 
 ## Verification and limits
 
-[Release QA](RELEASE_QA.md) records 140 passing Python tests, four browser workflows, performance measurements and Docker checks. Two non-blocking Lucide build warnings remain. Hosted Actions, real mobile hardware and a manual screen-reader review are outstanding.
+[Release QA](RELEASE_QA.md) records 140 passing Python tests, four browser workflows, performance measurements and Docker checks. Two non-blocking Lucide build warnings remain. Real mobile hardware and a manual screen-reader review are outstanding.
 
 Only the reviewed Linux label formatter runs in Docker. Imported projects never run. The backtest reuses known fixtures across two same-day checkpoints. Results do not establish general prediction accuracy or production readiness. The app has no authentication. Keep it on loopback.
 

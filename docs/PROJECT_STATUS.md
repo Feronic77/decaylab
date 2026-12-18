@@ -1,6 +1,6 @@
 # Status · 2026-12-18
 
-Phase 10 portfolio and local release preparation are complete. See [setup](SETUP.md) for local startup. Imported projects remain static. Publication has not been authorized.
+Phase 10 portfolio and local release preparation are complete. See [setup](SETUP.md) for local startup. Imported projects remain static. The [public repository](https://github.com/Feronic77/decaylab) starts from the reviewed source snapshot. The [first hosted check](https://github.com/Feronic77/decaylab/actions/runs/50340570074) passed on Ubuntu.
 
 ## Public repository preparation · 18 December 2026
 
@@ -73,4 +73,4 @@ Live Chrome against the rebuilt container on 127.0.0.1:8040 read [Flask at 49943
 
 ## Next
 
-Manual screen-reader and physical-device verification remain open. Before sharing publicly, review licensing and visibility and obtain explicit approval. Hosted Actions remains unverified. Do not publish, push or deploy automatically.
+Manual screen-reader and physical-device verification remain open. License selection, release tagging and deployment remain separate decisions.

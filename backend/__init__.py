@@ -1,0 +1,1 @@
+"""DecayLab local service."""

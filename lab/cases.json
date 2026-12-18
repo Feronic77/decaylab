@@ -1,0 +1,11 @@
+{
+  "baseline": ["1.0", "1.0"],
+  "regression": ["2.0", "1.0"],
+  "repair-core": ["2.1", "1.0"],
+  "repair-adapter": ["2.0", "2.0"],
+  "upgrade-both": ["2.1", "2.0"],
+  "conflict": ["2.0", "3.0"],
+  "unsupported-python": ["3.0", "1.0"],
+  "unavailable": ["99.0", "1.0"],
+  "no-tests": ["1.0", "1.0"]
+}

@@ -1,0 +1,11 @@
+# Known limits
+
+- Imports support UTF-8 single-line named requirements and static project.dependencies. No dependency groups, optional tables, includes, paths, editable requirements, URLs, dynamic dependencies or lockfiles. No directory or installed environment inspection. Graphs and history require a bundled sample.
+- PyPI checks are opt-in for individual sample or public GitHub packages. They consider stable, non-yanked wheels and supported source archives, without checking platform tags, build tools, extras or transitive conflicts. A sample check uses only incoming edges in the recorded graph. Other environment variables produce a conditional result. Historical samples query current PyPI metadata and keep that evidence separate. Very large indexes above 4 MiB are unavailable.
+- GitHub inspection covers public default-branch root manifests only. Renamed repositories require their current URL. Anonymous API limits and connectivity can prevent even a cached import because the current commit is checked each time. No private repos, nested projects, branch picker or historical replay.
+- The recorded environment is Windows CPython 3.12.10. A Linux server replays those markers. Package hashes identify planned artifacts. Availability and installed behavior are unknown.
+- The layout assumes the supplied small layered graphs. The mobile tree shows one shortest path. Cycles and arbitrary shared dependencies need additional visualization before general imports.
+- Saved history has no pruning or schema conversion beyond migration 001. Desktop and Docker histories are separate.
+- Two Vite warnings mention Lucide's use client directives. The SPA is client-only. Chrome rendered the icons without runtime errors during verification.
+- Chrome, Edge, Playwright Firefox, WebKit and Docker were exercised locally. Hosted Actions, human screen-reader testing, physical mobile devices, production hosting, large graphs and arbitrary execution isolation remain unverified.
+- Trial history assumes a trusted local directory. Abrupt host termination can leave a stale running snapshot. There is no automatic pruning or resume. The picker scans history and displays the newest 50 entries. Search is limited to three reviewed upgrade pairs on two Linux runtimes.

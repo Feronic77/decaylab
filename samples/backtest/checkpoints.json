@@ -1,0 +1,163 @@
+[
+  {
+    "commit": "9d29eb16a44a775bdeccf920017db0a4a4b6ffbf",
+    "cutoff": "2026-12-14T16:17:26+00:00",
+    "fixture_sha256": "dde97bf29f27c09bb2b0bc332fca4f195ac9beefa21c34aa7d1c79f0542b02f5",
+    "bases": {
+      "3.12": "python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016"
+    },
+    "packages": {
+      "lab-core": {
+        "1.0": {
+          "python": ">=3.9",
+          "dependency": null
+        },
+        "2.0": {
+          "python": ">=3.9",
+          "dependency": null
+        },
+        "2.1": {
+          "python": ">=3.9",
+          "dependency": null
+        },
+        "3.0": {
+          "python": ">=3.13",
+          "dependency": null
+        }
+      },
+      "lab-adapter": {
+        "1.0": {
+          "python": ">=3.9",
+          "dependency": "lab-core>=1"
+        },
+        "2.0": {
+          "python": ">=3.9",
+          "dependency": "lab-core>=1"
+        },
+        "3.0": {
+          "python": ">=3.9",
+          "dependency": "lab-core>=2.1"
+        }
+      }
+    },
+    "pairs": [
+      [
+        "1.0",
+        "1.0"
+      ],
+      [
+        "2.0",
+        "1.0"
+      ],
+      [
+        "2.1",
+        "1.0"
+      ],
+      [
+        "2.0",
+        "2.0"
+      ],
+      [
+        "2.1",
+        "2.0"
+      ],
+      [
+        "2.0",
+        "3.0"
+      ],
+      [
+        "3.0",
+        "1.0"
+      ],
+      [
+        "99.0",
+        "1.0"
+      ],
+      [
+        "1.0",
+        "1.0"
+      ]
+    ]
+  },
+  {
+    "commit": "c3da9e3b1d7b06dd33fb045ab4ebc2daf77b076f",
+    "cutoff": "2026-12-14T16:32:43+00:00",
+    "fixture_sha256": "dde97bf29f27c09bb2b0bc332fca4f195ac9beefa21c34aa7d1c79f0542b02f5",
+    "bases": {
+      "3.12": "python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+      "3.13": "python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7"
+    },
+    "packages": {
+      "lab-core": {
+        "1.0": {
+          "python": ">=3.9",
+          "dependency": null
+        },
+        "2.0": {
+          "python": ">=3.9",
+          "dependency": null
+        },
+        "2.1": {
+          "python": ">=3.9",
+          "dependency": null
+        },
+        "3.0": {
+          "python": ">=3.13",
+          "dependency": null
+        }
+      },
+      "lab-adapter": {
+        "1.0": {
+          "python": ">=3.9",
+          "dependency": "lab-core>=1"
+        },
+        "2.0": {
+          "python": ">=3.9",
+          "dependency": "lab-core>=1"
+        },
+        "3.0": {
+          "python": ">=3.9",
+          "dependency": "lab-core>=2.1"
+        }
+      }
+    },
+    "pairs": [
+      [
+        "1.0",
+        "1.0"
+      ],
+      [
+        "2.0",
+        "1.0"
+      ],
+      [
+        "2.1",
+        "1.0"
+      ],
+      [
+        "2.0",
+        "2.0"
+      ],
+      [
+        "2.1",
+        "2.0"
+      ],
+      [
+        "2.0",
+        "3.0"
+      ],
+      [
+        "3.0",
+        "1.0"
+      ],
+      [
+        "99.0",
+        "1.0"
+      ],
+      [
+        "1.0",
+        "1.0"
+      ]
+    ]
+  }
+]

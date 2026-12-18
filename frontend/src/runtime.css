@@ -1,0 +1,108 @@
+.checkButton {
+  color: var(--accent);
+  font-size: 12px;
+  border: 1px solid #30514d;
+  padding: 6px 9px;
+  margin-top: 12px;
+  white-space: nowrap;
+}
+.runtime {
+  width: min(500px, 94vw);
+  max-height: 92dvh;
+  background: var(--panel);
+  border: 1px solid #384350;
+  color: inherit;
+  border-radius: 14px;
+  padding: 0;
+  overflow-wrap: anywhere;
+  text-align: left;
+  box-shadow: 0 24px 72px #0009;
+}
+.runtime::backdrop {
+  background: #030608b8;
+}
+.runtime > .row {
+  justify-content: space-between;
+  padding: 12px 20px;
+  border-bottom: 1px solid var(--line);
+}
+.runtime h2 {
+  margin: 0;
+  padding: 0;
+  min-height: 0;
+  border: none;
+  display: block;
+}
+.runtimeBody {
+  padding: 20px;
+}
+.constraints {
+  display: grid;
+  max-height: 95px;
+  overflow: auto;
+  gap: 5px;
+}
+.constraints code {
+  font-size: 15px;
+  color: var(--accent);
+  white-space: pre-wrap;
+}
+.runtime .runtimeBody form {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 18px 0 0;
+}
+.runtime .runtimeBody label {
+  min-width: 190px;
+  flex: 1;
+  font-size: 13px;
+  color: var(--muted);
+  min-height: 40px;
+  justify-content: space-between;
+}
+.runtime .runtimeBody input {
+  width: 76px;
+  color: white;
+  font:
+    14px Consolas,
+    monospace;
+  text-align: right;
+}
+.runtime .primary {
+  flex: auto;
+  justify-content: center;
+}
+.runtime .verdict {
+  margin-top: 18px;
+  padding: 14px;
+  background: #202631;
+  border-radius: 8px;
+}
+.runtime .verdict p {
+  margin-top: 5px;
+}
+.runtime .candidate b,
+.runtime .evidenceLinks a {
+  color: var(--accent);
+}
+.runtime .warning,
+.runtime .blocked b,
+.runtime .no_match b {
+  color: #ffc488;
+}
+.runtime dl {
+  grid-template-columns: 1fr minmax(0, 35%);
+  gap: 8px;
+}
+.runtime .evidenceLinks {
+  margin-top: 18px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-size: 13px;
+}
+.runtime .evidenceLinks a {
+  padding: 4px 0;
+}

@@ -1,0 +1,199 @@
+.trials .heading a {
+  font-size: 13px;
+  color: var(--accent);
+  border: 1px solid var(--line);
+}
+.trialGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(345px, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+.trialGrid h2 {
+  color: #eef2f7;
+  margin: 0;
+}
+.trialLine {
+  display: grid;
+  grid-template-columns: 1.6fr 0.7fr 0.8fr 1.15fr 1.25fr;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 17px;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  text-align: left;
+  font-size: 13px;
+}
+.trialHeader {
+  color: var(--muted);
+  background: #10141a;
+  font-size: 12px;
+}
+.trialLine em {
+  display: none;
+}
+.trialLine span:nth-child(4) {
+  color: var(--muted);
+}
+.trialLine[aria-pressed="true"] {
+  background: #1b292e;
+  box-shadow: inset 3px 0 var(--accent);
+}
+.outcome {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  font-size: 13px;
+  color: #ffb177;
+}
+.outcome.passed {
+  color: var(--accent);
+}
+.outcome.regression {
+  color: #ff9a95;
+}
+.outcome.untested {
+  color: var(--muted);
+}
+.trialDetail p:first-child {
+  margin: 0;
+  color: #dce4ee;
+}
+.trialDetail details {
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+}
+.trialDetail summary {
+  cursor: pointer;
+}
+.trialDetail pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 12px;
+  max-height: 290px;
+  margin-bottom: 0;
+}
+.trialDetail code {
+  overflow-wrap: anywhere;
+  font-size: 12px;
+}
+.trialDetail dd {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 1100px) {
+  .trialGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 740px) {
+  .trialGrid .bar {
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .trialLine {
+    grid-template-columns: 1fr 1fr;
+    padding: 13px;
+  }
+  .trialHeader {
+    display: none;
+  }
+  .trialLine em {
+    display: inline;
+    font-style: normal;
+    color: var(--muted);
+  }
+  .trialLine span:first-child {
+    grid-column: 1/-1;
+    font-weight: 600;
+  }
+  .trialDetail dd {
+    font-size: 12px;
+  }
+  .trials .heading a {
+    align-self: flex-start;
+  }
+}
+@media (max-width: 460px) {
+  header nav .badge {
+    display: none;
+  }
+  header nav .brand {
+    margin-right: auto;
+  }
+}
+.backToTrials {
+  display: flex;
+  color: var(--accent);
+  padding: 10px 16px;
+  font-size: 13px;
+}
+.runPicker,
+.progress,
+.recommendations > button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.runPicker {
+  margin: 18px 0 12px;
+  gap: 5px;
+}
+.runPicker label {
+  font-size: 13px;
+  color: var(--muted);
+  min-width: 0;
+  max-width: calc(100% - 42px);
+  flex-wrap: wrap;
+}
+.runPicker select {
+  appearance: auto;
+  width: auto;
+  min-width: 0;
+  max-width: 100%;
+  padding: 3px;
+  color: white;
+}
+.progress {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 16px 0;
+}
+.progress progress {
+  accent-color: var(--accent);
+}
+.progress small {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.recommendations {
+  margin: 18px 0;
+  padding: 17px 20px;
+  background: #111e20;
+  border: 1px solid #254342;
+  border-radius: 10px;
+}
+.recommendations p {
+  margin: 6px 0 12px;
+}
+.recommendations > button {
+  font-size: 13px;
+  padding: 5px 0;
+  text-align: left;
+}
+.recommendations button[aria-pressed="true"] span {
+  color: var(--accent);
+}
+.recommendations code {
+  color: var(--accent);
+}
+.recommendations span {
+  color: #bcc8d1;
+}
+.trialDetail p {
+  overflow-wrap: anywhere;
+}

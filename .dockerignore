@@ -1,0 +1,14 @@
+**
+!pyproject.toml
+!uv.lock
+!backend/
+!backend/*.py
+!backend/*.sql
+!samples/
+!samples/**
+!frontend/
+!frontend/dist/
+!frontend/dist/**
+**/__pycache__/
+**/.env*
+frontend/node_modules/**

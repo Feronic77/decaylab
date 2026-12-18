@@ -1,0 +1,324 @@
+[
+  {
+    "id": "28101aeaccfb4ae29a34ddca985ca52a",
+    "runtime": "3.12",
+    "base": "python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+    "image": "sha256:c4297d17afeec0cf4192b6b9ee4a533ef0a583d0537eb902e171a7b38ba77c3d",
+    "recorded": "2026-12-14T16:33:54.237422+00:00",
+    "updated": "2026-12-14T16:34:04.553662+00:00",
+    "fixture_sha256": "dde97bf29f27c09bb2b0bc332fca4f195ac9beefa21c34aa7d1c79f0542b02f5",
+    "python": "3.12.16",
+    "pip": "25.0.1",
+    "pytest": "9.2.0",
+    "rows": [
+      {
+        "pins": [
+          "1.0",
+          "1.0"
+        ],
+        "install_exit": 0,
+        "tests": {
+          "exit": 0,
+          "counts": {
+            "passed": 2,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0
+          },
+          "collected": [
+            "test_blank_label",
+            "test_public_label_contract"
+          ]
+        }
+      },
+      {
+        "pins": [
+          "2.0",
+          "1.0"
+        ],
+        "install_exit": 0,
+        "tests": {
+          "exit": 1,
+          "counts": {
+            "passed": 0,
+            "failed": 2,
+            "skipped": 0,
+            "errors": 0
+          },
+          "collected": [
+            "test_blank_label",
+            "test_public_label_contract"
+          ]
+        }
+      },
+      {
+        "pins": [
+          "2.1",
+          "1.0"
+        ],
+        "install_exit": 0,
+        "tests": {
+          "exit": 0,
+          "counts": {
+            "passed": 2,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0
+          },
+          "collected": [
+            "test_blank_label",
+            "test_public_label_contract"
+          ]
+        }
+      },
+      {
+        "pins": [
+          "2.0",
+          "2.0"
+        ],
+        "install_exit": 0,
+        "tests": {
+          "exit": 0,
+          "counts": {
+            "passed": 2,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0
+          },
+          "collected": [
+            "test_blank_label",
+            "test_public_label_contract"
+          ]
+        }
+      },
+      {
+        "pins": [
+          "2.1",
+          "2.0"
+        ],
+        "install_exit": 0,
+        "tests": {
+          "exit": 0,
+          "counts": {
+            "passed": 2,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0
+          },
+          "collected": [
+            "test_blank_label",
+            "test_public_label_contract"
+          ]
+        }
+      },
+      {
+        "pins": [
+          "2.0",
+          "3.0"
+        ],
+        "install_exit": 1,
+        "tests": null
+      },
+      {
+        "pins": [
+          "3.0",
+          "1.0"
+        ],
+        "install_exit": 1,
+        "tests": null
+      },
+      {
+        "pins": [
+          "99.0",
+          "1.0"
+        ],
+        "install_exit": 1,
+        "tests": null
+      },
+      {
+        "pins": [
+          "1.0",
+          "1.0"
+        ],
+        "install_exit": 0,
+        "tests": {
+          "exit": 5,
+          "counts": {
+            "passed": 0,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0
+          },
+          "collected": []
+        }
+      }
+    ]
+  },
+  {
+    "id": "1b78e9bd9a0e46948542adcac40d9c38",
+    "runtime": "3.13",
+    "base": "python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+    "image": "sha256:2aa88cc12d8e453270083788f80eca6f6ac3b397530d83bfe8c5500fcb8867d3",
+    "recorded": "2026-12-14T16:34:04.750198+00:00",
+    "updated": "2026-12-14T16:34:14.998843+00:00",
+    "fixture_sha256": "dde97bf29f27c09bb2b0bc332fca4f195ac9beefa21c34aa7d1c79f0542b02f5",
+    "python": "3.13.18",
+    "pip": "26.2.2",
+    "pytest": "9.2.0",
+    "rows": [
+      {
+        "pins": [
+          "1.0",
+          "1.0"
+        ],
+        "install_exit": 0,
+        "tests": {
+          "exit": 0,
+          "counts": {
+            "passed": 2,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0
+          },
+          "collected": [
+            "test_blank_label",
+            "test_public_label_contract"
+          ]
+        }
+      },
+      {
+        "pins": [
+          "2.0",
+          "1.0"
+        ],
+        "install_exit": 0,
+        "tests": {
+          "exit": 1,
+          "counts": {
+            "passed": 0,
+            "failed": 2,
+            "skipped": 0,
+            "errors": 0
+          },
+          "collected": [
+            "test_blank_label",
+            "test_public_label_contract"
+          ]
+        }
+      },
+      {
+        "pins": [
+          "2.1",
+          "1.0"
+        ],
+        "install_exit": 0,
+        "tests": {
+          "exit": 0,
+          "counts": {
+            "passed": 2,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0
+          },
+          "collected": [
+            "test_blank_label",
+            "test_public_label_contract"
+          ]
+        }
+      },
+      {
+        "pins": [
+          "2.0",
+          "2.0"
+        ],
+        "install_exit": 0,
+        "tests": {
+          "exit": 0,
+          "counts": {
+            "passed": 2,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0
+          },
+          "collected": [
+            "test_blank_label",
+            "test_public_label_contract"
+          ]
+        }
+      },
+      {
+        "pins": [
+          "2.1",
+          "2.0"
+        ],
+        "install_exit": 0,
+        "tests": {
+          "exit": 0,
+          "counts": {
+            "passed": 2,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0
+          },
+          "collected": [
+            "test_blank_label",
+            "test_public_label_contract"
+          ]
+        }
+      },
+      {
+        "pins": [
+          "2.0",
+          "3.0"
+        ],
+        "install_exit": 1,
+        "tests": null
+      },
+      {
+        "pins": [
+          "3.0",
+          "1.0"
+        ],
+        "install_exit": 0,
+        "tests": {
+          "exit": 0,
+          "counts": {
+            "passed": 2,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0
+          },
+          "collected": [
+            "test_blank_label",
+            "test_public_label_contract"
+          ]
+        }
+      },
+      {
+        "pins": [
+          "99.0",
+          "1.0"
+        ],
+        "install_exit": 1,
+        "tests": null
+      },
+      {
+        "pins": [
+          "1.0",
+          "1.0"
+        ],
+        "install_exit": 0,
+        "tests": {
+          "exit": 5,
+          "counts": {
+            "passed": 0,
+            "failed": 0,
+            "skipped": 0,
+            "errors": 0
+          },
+          "collected": []
+        }
+      }
+    ]
+  }
+]

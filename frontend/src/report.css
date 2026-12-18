@@ -1,0 +1,237 @@
+.meta .reportToggle {
+  color: var(--accent);
+  font-size: 13px;
+  gap: 6px;
+  padding: 5px 9px;
+  background: #142522;
+  border: 1px solid #24433d;
+  margin-left: 5px;
+}
+.reportTop,
+.reportSummary,
+.reportFilters,
+.scopeNote,
+.reportTop form,
+.projectBounds,
+.reportCols > span {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.reportTop,
+.reportSummary,
+.reportFilters,
+.scopeNote,
+.reportCols,
+.ignored,
+.emptyReport,
+.rowEvidence {
+  padding: 17px 22px;
+}
+.reportTop,
+.reportSummary,
+.reportFilters,
+.reportHead,
+.reportRow {
+  border-bottom: 1px solid var(--line);
+}
+.reportTop {
+  justify-content: space-between;
+}
+.reportTop h2 {
+  font-size: 18px;
+}
+.reportTop p,
+.reportSummary p {
+  margin: 5px 0 0;
+}
+.reportTop label {
+  font-size: 13px;
+  min-height: 39px;
+  color: var(--muted);
+}
+.reportTop input {
+  width: 78px;
+  font:
+    14px Consolas,
+    monospace;
+  color: white;
+  text-align: right;
+}
+.scopeNote {
+  font-size: 13px;
+  color: #b5c6de;
+  background: #19222e;
+  flex-wrap: nowrap;
+  padding-block: 12px;
+}
+.reportSummary {
+  gap: 28px;
+}
+.reportSummary a {
+  color: var(--accent);
+  font-size: 13px;
+  margin-left: auto;
+}
+.repoReport .blocked,
+.repoReport .incomplete,
+.repoReport .unknown {
+  color: #ffc58b;
+}
+.repoReport .match,
+.repoReport .no_exclusions {
+  color: var(--accent);
+}
+.projectBounds,
+.reportFilters,
+.emptyReport,
+.ignored {
+  font-size: 13px;
+  color: var(--muted);
+}
+.reportFilters {
+  gap: 5px;
+  padding-block: 10px;
+}
+.reportFilters button[aria-pressed="true"] {
+  background: #28323e;
+  color: white;
+}
+.reportCols {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) 1fr 1fr minmax(0, 1.35fr);
+  gap: 10px;
+  align-items: center;
+}
+.reportHead {
+  font-size: 12px;
+  color: var(--muted);
+  padding-block: 12px;
+  background: #10141a;
+}
+.reportRow summary,
+.ignored summary {
+  cursor: pointer;
+}
+.reportRow summary {
+  list-style: none;
+  font:
+    14px Consolas,
+    monospace;
+}
+.reportRow summary:hover {
+  background: #ffffff06;
+}
+.reportRow summary > span:first-child {
+  gap: 9px;
+}
+.reportRow small {
+  margin: 0;
+}
+.reportRow summary svg.lucide {
+  width: 14px;
+  color: var(--muted);
+}
+.reportRow[open] summary svg {
+  transform: rotate(90deg);
+}
+.reportRow em {
+  display: none;
+}
+.reportRow code,
+.ignored code,
+.rowEvidence code {
+  font:
+    13px Consolas,
+    monospace;
+  overflow-wrap: anywhere;
+}
+.reportBadge {
+  display: inline-block;
+  color: var(--muted);
+  background: #252b35;
+  padding: 4px 8px;
+  border-radius: 5px;
+  font:
+    12px "Segoe UI",
+    sans-serif;
+}
+.reportBadge.blocked {
+  background: #3b2626;
+  color: #ffafa5;
+}
+.reportBadge.match {
+  background: #15312f;
+}
+.reportBadge.unknown {
+  background: #352c23;
+}
+.rowEvidence {
+  padding-top: 0;
+  padding-left: 45px;
+}
+.rowEvidence p {
+  margin-top: 4px;
+}
+@media (max-width: 850px) {
+  .reportTop,
+  .reportSummary,
+  .reportFilters,
+  .scopeNote,
+  .reportCols,
+  .ignored,
+  .emptyReport,
+  .rowEvidence {
+    padding: 13px;
+  }
+  .reportTop form {
+    width: 100%;
+    gap: 8px;
+  }
+  .reportTop label {
+    flex: 1;
+    justify-content: space-between;
+  }
+  .reportTop input {
+    width: 65px;
+  }
+  .reportHead {
+    display: none;
+  }
+  .reportCols {
+    grid-template-columns: 1fr 1fr;
+  }
+  .reportCols > span:first-child,
+  .reportCols > code {
+    grid-column: 1/-1;
+  }
+  .reportCols > code:before {
+    content: "Requires Python · ";
+    color: var(--muted);
+  }
+  .reportRow em {
+    display: block;
+    font:
+      12px Consolas,
+      monospace;
+    color: var(--muted);
+  }
+  .reportSummary {
+    gap: 12px;
+    justify-content: space-between;
+  }
+  .reportSummary a {
+    margin-left: 0;
+    padding-left: 0;
+  }
+  .projectBounds {
+    gap: 6px;
+  }
+  .reportFilters {
+    gap: 0;
+  }
+  .meta .reportToggle {
+    margin-left: 0;
+  }
+}

@@ -1,0 +1,9 @@
+**
+!harness.txt
+!build_wheels.py
+!cases.json
+!trial.py
+!fixtures/
+fixtures/**
+!fixtures/contract.py
+!fixtures/empty.py

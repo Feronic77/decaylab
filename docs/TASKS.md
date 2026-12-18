@@ -1,0 +1,23 @@
+# Milestone checklist
+
+- [x] Inspect Windows workspace and toolchain. Review existing tools and select the MVP.
+- [x] Create local API, migrations, locks, sample snapshots and explorer.
+- [x] Verify preview, analysis, directed paths, details, JSON and persistent history.
+- [x] Repeat tests in clean local checkout, verify Compose and capture screenshot.
+- [x] Add CI definition. Hosted run awaits publication approval.
+- [x] Phase 4 · local manifest import, limits, safe errors, unknown transitive state, JSON export and adversarial input tests.
+- [x] Add opt-in public GitHub retrieval, commit-pinned root manifests, a bounded cache and provenance in JSON.
+- [x] Add opt-in PyPI metadata checks for samples and GitHub imports, including source-linked evidence and independent project bounds. Keep local files offline.
+- [x] Compare sample and saved snapshots offline. Separate missing evidence, inactive conditions, pin conflicts and Python exclusions. Preserve the observed graph.
+- [x] Prepare and execute healthy, older-compatible, conflict, runtime mismatch, missing release, regression, no-tests and multiple-repair fixtures.
+- [x] Check controlled runner isolation, collect baseline and trial evidence, exercise timeout cleanup and expose a read-only comparison.
+- [x] Persist separate trial runs, add stage progress, verify cancellation and failure recovery, then evaluate a second pinned Python runtime.
+- [x] Benchmark bounded search against exhaustive small fixtures and verify both repair paths on Python 3.12 and 3.13.
+- [x] Phase 7 · archive controlled checkpoints, verify later evidence cannot change predictions and export backtest reports.
+- [x] Phase 8 · keyboard navigation, focus recovery, responsive layouts, error states and automated accessibility regression checks.
+- [x] Phase 9 · clean install, security review, regression and performance runs, four browser channels and automated accessibility checks.
+- [ ] Complete a manual screen-reader walkthrough before claiming accessibility conformance.
+- [x] Phase 10 · prepare the case study, diagrams, screenshots, demo script, local deployment guide, release notes and interview materials. Rehearse with Compose and a standalone archive.
+- [x] Generate and verify a private narrated demo with captions from the reviewed trials and backtest.
+- [x] Prepare the repository profile, README, API walkthrough, future roadmap and contribution guide. Review tracked files and local history before sharing.
+- [ ] Publication remains separate and requires explicit approval. Confirm licensing and visibility before any public release.

@@ -1,0 +1,20 @@
+services:
+  explorer:
+    build: .
+    ports:
+      - "127.0.0.1:8040:8000"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    volumes:
+      - history:/data
+      - ./.local/trial-runs:/runs:ro
+    environment:
+      DECAYLAB_TRIAL_RUNS: /runs
+    tmpfs:
+      - /tmp
+    mem_limit: 384m
+    cpus: 1
+    pids_limit: 80
+volumes:
+  history:
